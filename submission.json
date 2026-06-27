@@ -1,0 +1,18 @@
+{
+  "slug": "azuki--zphy919",
+  "pet_slug": "azuki",
+  "author_slug": "zphy919",
+  "name": "Azuki",
+  "author": "zphy919",
+  "author_handle": "zphy919",
+  "author_url": "https://github.com/zphy919",
+  "primary_category": "Mascots",
+  "tags": ["codex-pet", "azuki", "mascot", "animated", "hand-drawn"],
+  "source_type": "fan-art",
+  "source_url": "",
+  "license": "CC BY-NC 4.0",
+  "codex_install": {
+    "pet_json": "pet.json",
+    "spritesheet": "spritesheet.webp"
+  }
+}
